@@ -1,0 +1,413 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer components {
+    body {
+        font-family: 'Inter', sans-serif;
+        background: linear-gradient(to bottom right, #3d8ec4, #080a8d);
+        min-height: 100vh;
+        color: #1e293b;
+        line-height: 1.6;
+        padding: 20px;
+    }
+
+    .container {
+        max-width: 1200px;
+        margin-left: auto;
+        margin-right: auto;
+        padding: 2rem 1rem;
+    }
+
+    
+    .resume-header {
+        background: linear-gradient(135deg, #4f46e5, #4338ca);
+        color: white;
+        border-radius: 16px;
+        box-shadow: 0 10px 25px rgba(79, 70, 229, 0.2);
+        padding: 40px;
+        margin-bottom: 30px;
+        position: relative;
+        overflow: hidden;
+    }
+
+    .resume-header::before {
+        content: '';
+        position: absolute;
+        top: -50%;
+        right: -50%;
+        width: 100%;
+        height: 200%;
+        background: rgba(255, 255, 255, 0.1);
+        transform: rotate(30deg);
+    }
+
+    .header-content {
+        display: flex;
+        align-items: center;
+        gap: 30px;
+        position: relative;
+        z-index: 1;
+    }
+
+    .profile-image-container {
+        width: 160px;
+        height: 160px;
+        border-radius: 50%;
+        overflow: hidden;
+        border: 4px solid white;
+        box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+        flex-shrink: 0;
+    }
+
+    .profile-image {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+
+    .header-text {
+        flex: 1;
+    }
+
+    .name {
+        font-size: 2.5rem;
+        font-weight: 700;
+        margin-bottom: 5px;
+    }
+
+    .title {
+        font-size: 1.3rem;
+        opacity: 0.9;
+        margin-bottom: 20px;
+    }
+
+    .contact-info {
+        display: flex;
+        gap: 25px;
+        flex-wrap: wrap;
+    }
+
+    .contact-item {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        font-size: 1rem;
+    }
+
+    .contact-icon {
+        font-size: 1.2rem;
+        width: 30px;
+        text-align: center;
+    }
+
+    .contact-link {
+        color: white;
+        text-decoration: none;
+        transition: opacity 0.3s;
+    }
+
+    .contact-link:hover {
+        opacity: 0.8;
+    }
+
+    
+    .resume-body {
+        display: grid;
+        grid-template-columns: 2fr 1fr;
+        gap: 30px;
+    }
+
+
+    .card {
+        background: white;
+        border-radius: 12px;
+        box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+        padding: 25px;
+        margin-bottom: 25px;
+        transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+    }
+
+    .card-title {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        font-size: 1.4rem;
+        margin-bottom: 20px;
+        color: #4f46e5;
+        padding-bottom: 10px;
+        border-bottom: 2px solid #e2e8f0;
+    }
+
+    .title-icon {
+        font-size: 1.3rem;
+    }
+
+    
+    .skills-container {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    .skill-tag {
+        background: linear-gradient(135deg, #4f46e5, #ec4899);
+        color: white;
+        padding: 8px 16px;
+        border-radius: 20px;
+        font-size: 0.9rem;
+        font-weight: 500;
+        transition: transform 0.3s;
+    }
+
+    .skill-tag:hover {
+        transform: scale(1.05);
+    }
+
+
+    .education-table {
+        width: 100%;
+        border-collapse: collapse;
+    }
+
+    .table-header {
+        background-color: #f8fafc;
+    }
+
+    .table-row:nth-child(even) {
+        background-color: #f8fafc;
+    }
+
+    .table-cell {
+        padding: 14px 16px;
+        text-align: left;
+        border-bottom: 1px solid #e2e8f0;
+    }
+
+    
+    .leadership-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 20px;
+    }
+
+    .leadership-card {
+        background: #f8fafc;
+        padding: 20px;
+        border-radius: 10px;
+        border-left: 4px solid #4f46e5;
+        transition: transform 0.3s;
+    }
+
+    .leadership-card:hover {
+        transform: translateX(5px);
+    }
+
+    .leadership-title {
+        font-size: 1.1rem;
+        margin-bottom: 10px;
+        color: #1e293b;
+    }
+
+    .leadership-text {
+        color: #64748b;
+        font-size: 0.95rem;
+    }
+
+    
+    .languages-container {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .language-item {
+        margin-bottom: 10px;
+    }
+
+    .language-header {
+        display: flex;
+        justify-content: space-between;
+        margin-bottom: 8px;
+    }
+
+    .language-name {
+        font-weight: 600;
+    }
+
+    .language-level {
+        color: #64748b;
+        font-size: 0.9rem;
+    }
+
+    .progress-bar {
+        height: 8px;
+        background-color: #e2e8f0;
+        border-radius: 4px;
+        overflow: hidden;
+    }
+
+    .progress-fill {
+        height: 100%;
+        border-radius: 4px;
+    }
+
+    .english-progress {
+        width: 95%;
+        background: linear-gradient(90deg, #4f46e5, #6366f1);
+    }
+
+    .kakwa-progress {
+        width: 100%;
+        background: linear-gradient(90deg, #10b981, #34d399);
+    }
+
+    
+    .references-container {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .reference-card {
+        background: #f8fafc;
+        padding: 20px;
+        border-radius: 10px;
+        border-left: 4px solid #ec4899;
+    }
+
+    .reference-name {
+        font-size: 1.1rem;
+        margin-bottom: 5px;
+        color: #1e293b;
+    }
+
+    .reference-contact {
+        color: #4f46e5;
+        margin-bottom: 5px;
+        font-weight: 500;
+    }
+
+    .reference-position {
+        color: #64748b;
+        font-size: 0.95rem;
+    }
+
+    
+    .download-section {
+        background: linear-gradient(135deg, #4f46e5, #ec4899);
+        border-radius: 12px;
+        padding: 25px;
+        color: white;
+        text-align: center;
+        margin-top: 10px;
+    }
+
+    .download-title {
+        font-size: 1.3rem;
+        margin-bottom: 10px;
+    }
+
+    .download-text {
+        margin-bottom: 20px;
+        opacity: 0.9;
+    }
+
+    .download-button {
+        background: white;
+        color: #4f46e5;
+        border: none;
+        padding: 12px 25px;
+        border-radius: 30px;
+        font-size: 1rem;
+        font-weight: 600;
+        cursor: pointer;
+        display: inline-flex;
+        align-items: center;
+        gap: 10px;
+        transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .download-button:hover {
+        transform: translateY(-3px);
+        box-shadow: 0 6px 15px rgba(255, 255, 255, 0.3);
+    }
+
+    .button-icon {
+        font-size: 1.1rem;
+    }
+
+    
+    .footer {
+        text-align: center;
+        padding: 20px;
+        color: #64748b;
+        margin-top: 30px;
+        border-top: 1px solid #e2e8f0;
+    }
+
+
+    @media (max-width: 992px) {
+        .resume-body {
+            grid-template-columns: 1fr;
+        }
+        
+        .header-content {
+            flex-direction: column;
+            text-align: center;
+        }
+        
+        .contact-info {
+            justify-content: center;
+        }
+    }
+
+    @media (max-width: 768px) {
+        .resume-header {
+            padding: 30px 20px;
+        }
+        
+        .name {
+            font-size: 2rem;
+        }
+        
+        .profile-image-container {
+            width: 140px;
+            height: 140px;
+        }
+        
+        .leadership-grid {
+            grid-template-columns: 1fr;
+        }
+        
+        .contact-info {
+            flex-direction: column;
+            gap: 15px;
+        }
+    }
+
+    @media (max-width: 480px) {
+        body {
+            padding: 10px;
+        }
+        
+        .card {
+            padding: 20px;
+        }
+        
+        .card-title {
+            font-size: 1.2rem;
+        }
+
+    }
+}
+    
+
+
